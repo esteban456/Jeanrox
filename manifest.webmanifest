@@ -1,0 +1,33 @@
+{
+    "name": "Metamorphosis — Sistema de Transformación",
+    "short_name": "Metamorphosis",
+    "description": "Análisis facial, estrategia estética y acompañamiento personal para construir tu mejor versión.",
+    "lang": "es",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#050505",
+    "theme_color": "#050505",
+    "categories": ["lifestyle", "education", "health"],
+    "icons": [
+        {
+            "src": "assets/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "assets/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
