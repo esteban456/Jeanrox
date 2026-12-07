@@ -6,5 +6,5 @@
 window.SITE = {
   brand: ['META', 'MORPHOSIS'],
   whatsapp: '573027402431',
-  email: 'rondoncaballerojuan88@gmail.com'
+  email: 'jeanroxsoporte@gmail.com'
 };
