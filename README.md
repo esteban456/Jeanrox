@@ -43,7 +43,7 @@ Abre `http://127.0.0.1:8765`.
 Si cambias `css/app.css`, `js/app.js` o `js/config.js`, actualiza el parámetro de caché en los HTML:
 
 ```html
-?v=20261206
+?v=20261207
 ```
 
 ## Publicar en GitHub Pages

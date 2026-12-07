@@ -1115,6 +1115,7 @@ button {
     width: 100%;
     height: clamp(400px, 52vw, 610px);
     object-fit: cover;
+    object-position: center top;
     filter: saturate(0.78) contrast(1.04);
 }
 
