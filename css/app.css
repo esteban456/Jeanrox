@@ -834,6 +834,14 @@ button {
     margin-top: clamp(0px, 4vw, 52px);
 }
 
+.m-shot.is-after img {
+    transform: translateY(-8px) scale(1.07);
+}
+
+.m-shot.is-after:hover img {
+    transform: translateY(-8px) scale(1.09);
+}
+
 .m-tag {
     position: absolute;
     z-index: 2;
