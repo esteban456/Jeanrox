@@ -1501,6 +1501,24 @@ button {
     letter-spacing: 0;
 }
 
+.m-plan-price .m-plan-old {
+    display: block;
+    margin-top: 10px;
+    color: #a3a3ad;
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.m-plan-price .m-plan-old s {
+    color: #c7c7d0;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgba(255, 255, 255, 0.55);
+}
+
 .m-plan h3 {
     margin: 0;
     color: #ffffff;
