@@ -1032,6 +1032,10 @@ button {
     transition: transform 0.7s var(--ease);
 }
 
+.m-case-shot.is-cover img {
+    object-fit: cover;
+}
+
 .m-case:hover .m-case-shot img {
     transform: scale(1.018);
 }
